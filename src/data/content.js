@@ -33,14 +33,14 @@ export const projects = [
     slug: "mudita",
     name: "Mudita Store",
     tagline: "Full-scale e-commerce platform for computers & electronics",
-    stack: ["Next.js", "Node.js", "React"],
+    stack: ["Spring Boot", "Next.js", "React"],
     link: "https://mudita.technirvana.com.np/",
     image: "/images/mudita.png",
     kind: "live",
     featured: true,
     notes: [
       "Storefront, catalogue and checkout for a computer and electronics retailer.",
-      "Server-rendered product pages for search visibility, with a Node.js API behind them.",
+      "Server-rendered product pages for search visibility, with a Spring Boot API behind them.",
     ],
   },
   {
